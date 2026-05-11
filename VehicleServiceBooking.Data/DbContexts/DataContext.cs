@@ -12,6 +12,7 @@ public class DataContext : DbContext
     public DataContext(DbContextOptions opt) : base(opt)
     {
     }
-    
-    //TODO: Add DbSet's here
+
+    public DbSet<ServiceType> ServiceTypes { get; set; }
+    public DbSet<Appointment> Appointments { get; set; }
 }
